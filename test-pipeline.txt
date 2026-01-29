@@ -1,0 +1,5 @@
+set test "Ini test 1"
+set angga "Angga Vb"
+set counter 100
+set number 1
+set aceng "Gondok"
